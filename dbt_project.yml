@@ -1,0 +1,4 @@
+name: duel_dbt
+version: "1.0.0"
+profile: duel_dbt
+model-paths: ["models"]
